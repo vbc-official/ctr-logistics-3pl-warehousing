@@ -1,0 +1,17 @@
+{
+  "name": "ctr-logistics-3pl-warehousing",
+  "displayName": "Soạn thảo Hợp đồng dịch vụ vận chuyển và kho vận 3PL",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ctr-logistics-3pl-warehousing",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Soạn thảo Hợp đồng dịch vụ vận chuyển và kho vận 3PL - Hợp đồng dịch vụ Logistics 3PL (vận tải đường bộ/biển, lưu kho, bốc xếp, đóng gói, quản lý tồn kho) | AI Skill Hợp đồng & NĐ 30",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill ctr-logistics-3pl-warehousing cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho ctr-logistics-3pl-warehousing"
+  ]
+}
